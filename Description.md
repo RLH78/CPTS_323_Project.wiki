@@ -1,5 +1,5 @@
 The goal of this project is to...
 
-# Hardware Interfaces
+##  Hardware Interfaces
 
-# Software Interfaces
+### Software Interfaces
