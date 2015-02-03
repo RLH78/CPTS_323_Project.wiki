@@ -2,4 +2,8 @@ The goal of this project is to design a Seek & Destroy Missile Offense System. O
 
 ### Hardware Interfaces
 
+Text
+
 ### Software Interfaces
+
+Text
