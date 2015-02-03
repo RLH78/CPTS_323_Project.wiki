@@ -8,7 +8,10 @@ Text to be added
 
 ### Risks/Mitigation
 
-Text to be added
+Risks for this project include the following:
+
+1. Scheduling Issues
+   * Scheduling issues could include................
 
 ### Deployment Strategy
 
