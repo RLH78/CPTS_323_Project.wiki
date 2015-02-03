@@ -12,6 +12,16 @@ Risks for this project include the following:
 
 1. Scheduling Issues
    * Scheduling issues could include................
+      * Mitigation: 
+2. Operational Issues
+   * Text
+      * Mitigation:
+3. Programmatic Issues
+   * Text
+      * Mitigation:  
+4. Technical Issues 
+   * Text
+      * Mitigation: 
 
 ### Deployment Strategy
 
