@@ -1,6 +1,6 @@
 ### Introduction
 
-Welcome to the CPTS_323_Project wiki for Team ______!
+Welcome to the CPTS_323_Project wiki for Team killshot!
 
 ### Page Directory
 
