@@ -12,3 +12,6 @@ The program must:
 * have video control
     * display a live video feed from an external camera
     * identify targets through the video feed
+* have missile control
+    * fire missiles 
+    *
