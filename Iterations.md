@@ -1,6 +1,3 @@
-# Iteration Information
-For more iteration information click [milestones](https://github.com/RLH78/CPTS_323_Project/milestones?with_issues=no)
-
 ## Iteration 1
 ### Mockup--Planning
 
@@ -30,3 +27,6 @@ Text
 ### Competition
 
 Text
+
+# Iteration Information
+For more iteration information click [milestones](https://github.com/RLH78/CPTS_323_Project/milestones?with_issues=no)
