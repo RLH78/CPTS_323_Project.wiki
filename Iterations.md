@@ -1,7 +1,9 @@
 ## Iteration 1
 ### Mockup--Planning
 
-Text
+This iteration involves planning and setting up the project. The purpose of this iteration is to help us better understand our requirements and to help us begin planning our future tasks.
+ 
+In this iteration, the planning for the project will be completed. We will set up our GitHub repository and wiki page, define system users and user stories, plan our iterations, create a project management plan, define our process, create GUI wireframes, and define formal use cases. We will check to see that each of these tasks is completed. Once each task is completed and the information is uploaded to our GitHub repository, Iteration 1 will be done.
 
 ## Iteration 2
 ### Command Line
