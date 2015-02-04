@@ -1,5 +1,5 @@
 ## Iteration 1
-### Mockup--Planning
+### Mockup/Planning
 
 This iteration involves planning and setting up the project. The purpose of this iteration is to help us better understand our requirements and to help us begin planning our future tasks.
  
@@ -8,22 +8,26 @@ In this iteration, the planning for the project will be completed. We will set u
 ## Iteration 2
 ### Command Line
 
-Text
+This iteration involves creating a command line interface. This interface will be completed during this iteration. 
+
+The command line interface must be capable of compiling and must meet the required specifications. Iteration 2 will be done when the command line interface meets this criteria.
 
 ## Iteration 3
 ### GUI
 
-Text
+This iteration involves creating a graphical user interface (GUI). This interface will be completed during this iteration. GUI development will involve studying binding/WPF, .net events, and observer, MVVM and MVC.
+
+The GUI interface must meet the required specifications and work properly. Iteration 3 will be complete when the GUI meets this criteria. 
 
 ## Iteration 4
 ### Automation
 
-Text
+Iteration 4 involves automation. In this iteration, we will complete the program's ability to connect and operate the missile launcher. 
 
 ## Iteration 5
 ### Imaging/Game Integration
 
-Text
+Iteration 5 involves imaging and game integration. Our software will be able to connect to a web camera and download target files from a game server. 
 
 ## Iteration 6
 ### Competition
