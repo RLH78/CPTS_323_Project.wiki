@@ -49,4 +49,6 @@ There are various risks associated with this project. They include the following
 
 ### Deployment Strategy
 
-Text to be added
+Before each iteration is completed, thorough testing will be performed on all source code.  We will attempt to locate any errors in the code and will make improvements before submitting the final product.  
+
+All products will be submitted through GitHub.  Notifications of software delivery and written documents will be submitted through Angel. The completed software will have a PDF manual that explains exactly how to download the software from GitHub.  An additional PDF manual will also explain how to install and run the software. The software will be installed via a created installer package. 
