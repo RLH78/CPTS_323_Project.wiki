@@ -1,1 +1,1 @@
-Wireframe info to be added
+[Wireframes](https://github.com/RLH78/CPTS_323_Project/blob/master/Images/Wireframes.pdf)
