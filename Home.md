@@ -10,6 +10,8 @@ Welcome to the CPTS_323_Project wiki for Team killshot!
 
 * [Wireframes](https://github.com/RLH78/CPTS_323_Project/wiki/Wireframes)
 
+* [Wireframes Use Case](https://github.com/RLH78/CPTS_323_Project/wiki/Wireframes-Use-Case)
+
 * [System Users](https://github.com/RLH78/CPTS_323_Project/wiki/System-Users)
 
 * [Iterations](https://github.com/RLH78/CPTS_323_Project/wiki/Iterations)
