@@ -14,11 +14,11 @@ The application requires two game modes:
 
 The software must have the following: 
 
-* Video control 
+* Video Control 
     * It will display a live video feed from an external camera 
     * It will identify targets through the video feed 
 
-* Missile control 
+* Missile Control 
     * The software will fire missiles. This will be controlled with a button
     * The missile turret will move with the use of an up, down, right, and left button
     * A reload button will set the number of missiles to fire 
@@ -29,11 +29,12 @@ The software must have the following:
     * The software will display the number of enemies left to destroy 
     * The software will display the remaining number of missiles to be fired 
 
-* Game Mode operations 
+* Game Mode Operations 
     * A start button will begin a new game 
     * A stop button will stop all automatic mode operations 
     * The software will load games from the game server 
     * The software will keep track of how long each game is played 
+    * The software will tweet messages to Twitter when a game is played
 
 * Game Server Communication 
     * The software will communicate with a game server to download game data 
