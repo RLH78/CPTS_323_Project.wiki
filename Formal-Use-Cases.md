@@ -53,3 +53,6 @@ Automatic Mode Screen or Manual Mode Screen
 Click continue and go to First Start-Up Screen
 Click the x on the upper right of screen and exit program
 First Start-Up Screen
+
+Game Client
+Display targets
