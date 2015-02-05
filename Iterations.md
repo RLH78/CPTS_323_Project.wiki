@@ -22,7 +22,9 @@ The GUI interface must meet the required specifications and work properly. Itera
 ## Iteration 4
 ### Automation
 
-Iteration 4 involves automation. In this iteration, we will complete the program's ability to connect and operate the missile launcher. 
+Iteration 4 involves automation. In this iteration, we will complete the program's ability to connect and operate the missile launcher. The software will be able to allow the user to move and aim the missile launcher in manual mode. 
+
+The software must be capable of correctly operating the missile launcher without errors. This iteration will be done on completion of this implementation.
 
 ## Iteration 5
 ### Imaging/Game Integration
