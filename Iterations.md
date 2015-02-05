@@ -29,14 +29,14 @@ The software must be capable of correctly operating the missile launcher without
 ## Iteration 5
 ### Imaging/Game Integration
 
-Iteration 5 involves imaging and game integration. Our software will be able to connect to a web camera and download target files from a game server. The software will be able to interpret the target file, which will allow users to play a game.
+Iteration 5 involves imaging and game integration. Our software must be able to connect to a web camera and download target files from a game server. The software must be able to interpret the target file, which will allow users to play a game.
 
-In this iteration the software will be finalized and all parts will be tested to make sure they work properly together. At completion of this iteration, the game will be able to be played from start to finish.
+In this iteration the software will be finalized and all parts will be tested to make sure they work properly together. At completion of this iteration, the game will be playable from start to finish. This iteration will be considered done when a game can be played to completion without any errors, and when the software can accurately locate and destroy targets. 
 
 ## Iteration 6
 ### Competition
 
-Text
+This iteration involves a competition. Our software must compete against the software of other teams. Using our software, we will play games in order to earn points. This iteration will be complete at the end of the competition once all the games have been completed. 
 
 # Iteration Information
 For more iteration information click [milestones](https://github.com/RLH78/CPTS_323_Project/milestones?with_issues=no)
