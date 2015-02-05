@@ -15,3 +15,5 @@ Welcome to the CPTS_323_Project wiki for Team killshot!
 * [Iterations](https://github.com/RLH78/CPTS_323_Project/wiki/Iterations)
 
 * [Project Management Plan](https://github.com/RLH78/CPTS_323_Project/wiki/Project-Management-Plan)
+
+* [Formal Use Cases](https://github.com/RLH78/CPTS_323_Project/wiki/Formal-Use-Cases)
