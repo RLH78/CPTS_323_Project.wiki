@@ -29,7 +29,9 @@ The software must be capable of correctly operating the missile launcher without
 ## Iteration 5
 ### Imaging/Game Integration
 
-Iteration 5 involves imaging and game integration. Our software will be able to connect to a web camera and download target files from a game server. 
+Iteration 5 involves imaging and game integration. Our software will be able to connect to a web camera and download target files from a game server. The software will be able to interpret the target file, which will allow users to play a game.
+
+In this iteration the software will be finalized and all parts will be tested to make sure they work properly together. At completion of this iteration, the game will be able to be played from start to finish.
 
 ## Iteration 6
 ### Competition
