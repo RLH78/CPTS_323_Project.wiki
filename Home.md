@@ -1,6 +1,6 @@
 ### Introduction
 
-Welcome to the CPTS_323_Project wiki for Team killshot!
+Welcome to the CPTS_323_Project wiki for Team Killshot!
 
 ### Page Directory
 
@@ -19,3 +19,5 @@ Welcome to the CPTS_323_Project wiki for Team killshot!
 * [Project Management Plan](https://github.com/RLH78/CPTS_323_Project/wiki/Project-Management-Plan)
 
 * [Formal Use Cases](https://github.com/RLH78/CPTS_323_Project/wiki/Formal-Use-Cases)
+
+* [Models](https://github.com/RLH78/CPTS_323_Project/wiki/Models)
