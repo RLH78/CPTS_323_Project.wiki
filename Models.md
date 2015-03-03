@@ -3,6 +3,6 @@
 
 ## Logical
 
-UML Diagrams Here
+UML Diagrams
 
 ![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/UML%20Documents_zps1qim7tkx.jpg)
