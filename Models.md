@@ -5,4 +5,5 @@
 
 UML Diagrams
 
-![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/UML%20Documents_zps1qim7tkx.jpg)
+![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/First_UML_zpsgetcljuu.png)
+![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/First_newUml_zpskrrw9vqn.png)
