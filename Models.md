@@ -1,9 +1,9 @@
 ## Sub-Page Directory
 * [Logical](https://github.com/RLH78/CPTS_323_Project/wiki/Models#logical)
-* [UML Diagrams](https://github.com/RLH78/CPTS_323_Project/wiki/Models#logical)
-* [UML Activity Diagrams](https://github.com/RLH78/CPTS_323_Project/wiki/Models#logical)
-* [UML Sequence Diagram](https://github.com/RLH78/CPTS_323_Project/wiki/Models#logical)
-* [UML Component Diagrams](https://github.com/RLH78/CPTS_323_Project/wiki/Models#logical)
+* [UML Diagrams](https://github.com/RLH78/CPTS_323_Project/wiki/Models#uml-diagrams)
+* [UML Activity Diagrams](https://github.com/RLH78/CPTS_323_Project/wiki/Models#uml-activity-diagrams)
+* [UML Sequence Diagram](https://github.com/RLH78/CPTS_323_Project/wiki/Models#uml-sequence-diagram)
+* [UML Component Diagrams](https://github.com/RLH78/CPTS_323_Project/wiki/Models#uml-component-diagrams)
 
 ## Logical
 
