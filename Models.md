@@ -11,7 +11,7 @@
 
 ![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/First_UML_zpsgetcljuu.png)
 ![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/First_newUml_zpskrrw9vqn.png)
-
+![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/UML_zpsdmyxq4sj.png)
 # UML Activity Diagrams
 ![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/activity%20diagram%20for%20game%20execution_zpsnbe77hxl.png)
 ![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/Activity%20Diagram%20for%20Live%20Video_zps97eqvxt0.jpg)
@@ -19,4 +19,4 @@
 # UML Sequence Diagram
 ![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/Sequence%20Diagram_zps3jlrbkci.png)
 # UML Component Diagrams 
-![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/UML_zpsdmyxq4sj.png)
+![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/Component%20Diagram_zpsh1ep2w42.jpg)
