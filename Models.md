@@ -20,3 +20,5 @@
 ![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/Sequence%20Diagram_zps3jlrbkci.png)
 # UML Component Diagrams 
 ![](http://i1382.photobucket.com/albums/ah280/nick82bnick82b/Component%20Diagram_zpsh1ep2w42.jpg)
+
+# UML Priority Queue Personal Project
